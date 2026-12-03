@@ -21,5 +21,5 @@ jobs:
           git config user.name "mahfuzurrahmanmunshi"
           git config user.email "mahfuz.bd.work@gmail.com"
           git add -A
-          git commit -m "Replace index.html with updated site"
+          git commit -m "Update SEO hidden tags - 40 name variants"
           git push
